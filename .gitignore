@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (available from Kaggle)
+*.csv
+*.parquet
+
+# Model files (reproducible from notebooks)
+*.h5
+*.pth
+
+# Environment files
+pytorch_mi_env_backup.txt
+*.txt.bak
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+# Core Deep Learning Frameworks
+torch==2.9.1
+tensorflow==2.20.0
+
+# Data Science & Machine Learning
+pandas==2.3.3
+numpy==2.2.6
+scikit-learn==1.7.2
+scipy==1.15.3
+
+# Visualization
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Jupyter Environment
+jupyterlab==4.5.1
+ipykernel==7.1.0
+notebook-shim==0.2.4
+
+# Data Format Support
+pyarrow==21.0.0
+
+# Additional Dependencies
+joblib==1.5.2
